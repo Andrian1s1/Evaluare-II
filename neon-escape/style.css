@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+    font-family: Arial;
+}
+
+canvas {
+    display: block;
+    filter: contrast(120%) brightness(110%);
+}
+
+/* UI */
+#ui {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+.buttons{margin-top:8px;display:flex;gap:8px}
+.buttons button{background:#0ff;color:#001;border:none;padding:8px 10px;border-radius:6px;cursor:pointer}
+.buttons button:active{transform:scale(.98)}
+
+/* Efect neon animat */
+h1 {
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #0ff;
+    }
+    to {
+        text-shadow: 0 0 30px #0ff, 0 0 50px #00f;
+    }
+}
