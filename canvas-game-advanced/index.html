@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Space Defender — Joc avansat</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <meta name="description" content="Mini joc Space Defender — shooter 2D pe canvas cu efecte și animații">
+</head>
+<body>
+  <header>
+    <h1>Space Defender</h1>
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <label>FPS: <input id="fpsRange" type="range" min="30" max="120" value="60"></label>
+      <span id="score">Scor: 0</span>
+      <span id="lives">Vieți: 3</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="stage">
+      <canvas id="gameCanvas" width="960" height="600"></canvas>
+    </div>
+  </main>
+
+  <footer>
+    <p>Proiect avansat — folosește obiecte, FPS control, setInterval/setTimeout, filtre CSS și transformări.</p>
+  </footer>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
