@@ -1,0 +1,16 @@
+:root{--bg:#0a1220;--accent:#ffd24d}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Arial;background:linear-gradient(180deg,#061428,#02101a);color:#eef}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 18px}
+.controls{display:flex;gap:12px;align-items:center}
+button{background:var(--accent);color:#012;padding:8px 12px;border-radius:6px;border:none;cursor:pointer}
+.stage{display:flex;justify-content:center;padding:8px}
+canvas{background:linear-gradient(180deg,#0b2036,#042033);border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,0.6)}
+
+/* small powerup pulse */
+.power{filter:drop-shadow(0 0 18px gold);transform:scale(1.02)}
+
+/* HUD */
+.hud{position:absolute;left:18px;top:18px;color:#fff}
+
+footer{padding:12px;color:#9aa}
